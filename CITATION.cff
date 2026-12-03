@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the thesis below."
+title: "Spacings of Discrete Order Statistics: Reproduction Code"
+authors:
+  - family-names: "Dzidzornu"
+    given-names: "Samuel K.-B."
+license: MIT
+preferred-citation:
+  type: thesis
+  thesis-type: "PhD thesis"
+  title: "Generalised Distribution of Spacings of Discrete Order Statistics"
+  authors:
+    - family-names: "Dzidzornu"
+      given-names: "Samuel K.-B."
+  institution:
+    name: "University of Ghana"
+  year: 2026
